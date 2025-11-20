@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Form Practice</title>
+</head>
+
+<body>
+    <h3>form</h3>
+    <div>
+        <form>
+            <label for="f_name">First Name:</label>
+            <br>
+            <input type="text" id="f_name" name="f_name">
+            <br>
+            <label for="l_name">Last Name:</label>
+            <br>
+            <input type="text" id="l_name" name="l_name">
+            <br>
+            <p>RMA?</p>
+            <input type="checkbox" id="rma_yes" name="rma_yes" value="yes">
+            <label for="rma_yes">Yes</label>
+
+            <span id="rma_yes_clicked"></span>
+            <br>
+            <br>
+            <label for="note">Note</label>
+            <br>
+            <textarea name="note" placeholder="Enter Notes"></textarea>
+            <br>
+            <br>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
